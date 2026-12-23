@@ -1,0 +1,18 @@
+1. H_nm: gamma formula, polar quadrature, position-space quadrature
+   (0, 0) 1.59576912160573071 1.97e-31 0.0
+   (0, 4) -0.0814337519838199869 -6.16e-32 0.0
+   (4, 4) 3.92708807270160292 3.94e-31 0.0
+   (4, 12) -0.0317997324406093916 -9.24e-32 0.0
+   (8, 20) -0.0134617660600754244 -8.17e-32 0.0
+2. vacuum clock: closed one-dimensional form, phase-space integral, certified upper bound
+   7 2.26932158974874 2.26932158974874 2.27084043336291
+   8 3.25875157501149 3.25875157501149 3.26147789235002
+   9 7.93190914580908 7.93190914580908 7.94417946436638
+3. D_max: closed form of Lemma 7 against the Euler-Lagrange quadratures
+   tau = 1.05: quadratures 1.9734455021332  closed form 1.9734455021332
+   tau = 2.0: quadratures 3.8666894131564  closed form 3.8666894131564
+   tau = 10.0: quadratures 5.9964335441268  closed form 5.9964335441268
+   tau = 100000.0: quadratures 11.498728813983  closed form 11.498728813983
+   tau = 1.0e+20: quadratures 21.488737017456  closed form 21.488737017456
+   tau = 1.0e+60: quadratures 36.32797864705  closed form 36.32797864705
+ALL CROSS CHECKS PASS

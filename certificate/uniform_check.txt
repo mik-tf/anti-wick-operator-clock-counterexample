@@ -1,0 +1,5 @@
+A. sigma = 0.42 2.192832267
+A. sigma = 1 - 10^-150 18.04631291
+A. constant 10^22 on [1/2, 1 - 10^-10]: 1.13878 289.751
+B. largest D_max / bound over 100 cases: 0.996117
+ALL UNIFORM CHECKS PASS

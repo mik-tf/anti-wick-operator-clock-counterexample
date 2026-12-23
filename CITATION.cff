@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Anti-Wick ordering does not restore the operator clock bound on a null cone"
+type: software
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: "Independent researcher"
+version: "1.0"
+date-released: 2026-12-23
+repository-code: "https://github.com/mik-tf/anti-wick-operator-clock-counterexample"
+abstract: "In the one-mode quantized null-cone clock model with anti-Wick (Berezin-Toeplitz) ordering, the untruncated operator inequality F_eps(T_ell) <= T_tau is false on the vacuum for every eps in (0,1) and every s with 0.42 <= s/Lambda <= 1 - 10^(-150), where Lambda = ln(1/eps). The proof combines an elementary growth bound for F_eps with one interval-certified spectral window of phi(Q)+phi(P)."
+license: CC-BY-4.0
+keywords:
+  - "Anti-Wick quantization"
+  - "Berezin-Toeplitz operators"
+  - "operator inequalities"
+  - "spectral measure"
+  - "resolvent bounds"
+  - "interval arithmetic"
+  - "null cone"
