@@ -26,7 +26,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Anti-Wick quantization; Berezin-Toeplitz operators; operator inequalities; spectral measure; resolvent bounds; interval arithmetic; null cone.
 
-*Version v1.0, 2026-12-23. This work is licensed under CC BY 4.0.*
+*Version v1.0.1, 2026-12-23. DOI: [10.5281/zenodo.25582442](https://doi.org/10.5281/zenodo.25582442). CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -575,7 +575,7 @@ The analysis is not formalized. The spectral theorem, Lemmas 1, 2, 5 and 6 as st
 
 # Code and data {#sec.code}
 
-The directory `certificate/` contains the programs and their recorded output. They cover Proposition 1 with Table 1, Proposition 2 with Table 2, the endpoint values in Section 5 with a numerical test of Lemma 6, and the three cross checks of Section 6. They need Python 3 with mpmath and NumPy. The certificate behind Theorem 1 took about seven minutes on a workstation. The interval programs rely on the outward rounding of the elementary functions in mpmath's `iv` context, which is not itself verified in a proof assistant. SHA-256 digests are in `SHA256SUMS`. The code and data are archived at https://github.com/mik-tf/anti-wick-operator-clock-counterexample; the archived DOI is added in version 1.0.1.
+The directory `certificate/` contains the programs and their recorded output. They cover Proposition 1 with Table 1, Proposition 2 with Table 2, the endpoint values in Section 5 with a numerical test of Lemma 6, and the three cross checks of Section 6. They need Python 3 with mpmath and NumPy. The certificate behind Theorem 1 took about seven minutes on a workstation. The interval programs rely on the outward rounding of the elementary functions in mpmath's `iv` context, which is not itself verified in a proof assistant. SHA-256 digests are in `SHA256SUMS`. The code and data are archived at https://github.com/mik-tf/anti-wick-operator-clock-counterexample (DOI: 10.5281/zenodo.25582442).
 
 \enlargethispage{2\baselineskip}
 

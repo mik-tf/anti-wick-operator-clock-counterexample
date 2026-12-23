@@ -2,8 +2,10 @@
 
 Author: Michaël Perreault (ORCID 0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-23.
-(DOI to be added)
+Version 1.0.1, 2026-12-23.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25582442.svg)](https://doi.org/10.5281/zenodo.25582442)
+(DOI: [10.5281/zenodo.25582442](https://doi.org/10.5281/zenodo.25582442))
 
 ## Result
 
@@ -41,7 +43,7 @@ rounding of the elementary functions in mpmath's `iv` context, which is not itse
 
 ## Cite as
 
-M. Perreault, *Anti-Wick ordering does not restore the operator clock bound on a null cone*, version 1.0, 2026, https://github.com/mik-tf/anti-wick-operator-clock-counterexample.
+M. Perreault, *Anti-Wick ordering does not restore the operator clock bound on a null cone*, version 1.0.1, 2026, https://github.com/mik-tf/anti-wick-operator-clock-counterexample (DOI: [10.5281/zenodo.25582442](https://doi.org/10.5281/zenodo.25582442)).
 
 ## Licences
 

@@ -25,7 +25,7 @@ header-includes:
 
 **Keywords.** Anti-Wick quantization; operator inequalities; vacuum state; spectral tail; interval arithmetic; null cone.
 
-*Version v1.0, 2026-12-23. This work is licensed under CC BY 4.0.*
+*Version v1.0.1, 2026-12-23. DOI: [10.5281/zenodo.25582442](https://doi.org/10.5281/zenodo.25582442). CC BY 4.0.*
 
 # The question {#sec.question}
 
